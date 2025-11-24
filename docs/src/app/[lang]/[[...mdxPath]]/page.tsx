@@ -53,7 +53,7 @@ const Page: FC<PageProps> = async (props) => {
   const result = await importPage(params.mdxPath, params.lang);
   const { default: MDXContent, toc, metadata } = result;
   return (
-    <Wrapper toc={toc} metadata={metadata}>
+    <Wrapper toc={toc} metadata={metadata} sourceCode="">
       <MDXContent {...props} params={params} />
     </Wrapper>
   );
